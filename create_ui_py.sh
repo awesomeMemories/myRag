@@ -1,0 +1,1 @@
+pyside6-uic gui/ventana_principal.ui -o gui/ui_ventana.py
